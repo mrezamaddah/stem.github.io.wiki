@@ -7,3 +7,5 @@ A force is a push or a pull. Forces are vectors. They have magnitude (how hard) 
 
 <img width="577" height="253" alt="image" src="https://github.com/user-attachments/assets/a7fa06e4-dfe1-45ae-9f88-fc9fac111924" />
 
+
+Contact vs. Non-Contact Forces
