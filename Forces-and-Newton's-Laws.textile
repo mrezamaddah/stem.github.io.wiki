@@ -41,3 +41,25 @@ A book rests on a table, see Figure above. Two forces act on it:
 	Table pushing up (normal force)
 These forces are equal in magnitude and opposite in direction. Book remains at rest.
 Net force = N-W=0
+
+
+*Newton's Second Law*
+The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.
+F_net/m=a
+Or more famously:
+F_net=ma
+
+This is the central equation of mechanics.
+It tells us:
+	Doubling the net force doubles the acceleration
+	Doubling the mass halves the acceleration
+	Acceleration is always in the direction of the net force
+
+
+*Newton's Third Law*
+For every action force, there is an equal and opposite reaction force.
+If object A exerts a force on object B, object B exerts a force of equal magnitude in the opposite direction on object A.
+Crucial: These forces act on different objects.
+They do not cancel. You cannot add them together because they are not on the same object.
+
+
