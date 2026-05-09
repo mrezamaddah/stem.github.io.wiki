@@ -1,11 +1,43 @@
-# The Concept of Force
+*The Concept of Force*
 A force is a push or a pull that can change the motion of an object. Forces can cause an object to start moving, stop moving, speed up, slow down, or change direction. In everyday life, forces occur whenever objects interact with one another. For example, when you push a box across the floor, pull a rope, or when gravity pulls an object toward Earth, forces are involved.
 A force is a push or a pull. Forces are vectors. They have magnitude (how hard) and direction (which way). The unit of force is the newton (N). One newton is the force required to accelerate a 1 kg mass at 1 m/s².
-**Note**: We assume that the entire weight of an object is concentrated at a single point. This point is called the center of mass, and all external forces acting on the object are considered to act at this point, see Figure ‎3.1. For a uniform object (like a regular box or sphere), the center of mass is located at its geometric center. For irregular objects, the center of mass may be located at a different point depending on how the mass is distributed.
+**Note**: We assume that the entire weight of an object is concentrated at a single point. This point is called the center of mass, and all external forces acting on the object are considered to act at this point, see follwing picture. For a uniform object (like a regular box or sphere), the center of mass is located at its geometric center. For irregular objects, the center of mass may be located at a different point depending on how the mass is distributed.
 
 
 
 <img width="577" height="253" alt="image" src="https://github.com/user-attachments/assets/a7fa06e4-dfe1-45ae-9f88-fc9fac111924" />
 
 
-Contact vs. Non-Contact Forces
+*Contact vs. Non-Contact Forces*
+*Contact forces* require touching:
+•	Friction
+•	Tension (rope or string)
+•	Normal force (surface pushing up)
+•	Air resistance
+•	Applied force (a person pushing)
+*Non-contact forces* act at a distance:
+•	Gravity
+•	Magnetism
+•	Electric forces
+
+*Newton's First Law*
+An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted upon by a net external force.
+This is the law of inertia.
+Inertia is the tendency of an object to resist changes in its motion. Mass is a measure of inertia. 
+More mass = more inertia = harder to start moving or stop.
+
+Key insight:
+If velocity is constant (including zero), net force = 0.
+We call this equilibrium.
+
+Example: Equilibrium
+
+ 
+<img width="384" height="286" alt="image" src="https://github.com/user-attachments/assets/594e0759-148a-49af-bf0e-72b16d0a28f0" />
+
+
+A book rests on a table, see Figure above. Two forces act on it:
+	Gravity pulling down (weight)
+	Table pushing up (normal force)
+These forces are equal in magnitude and opposite in direction. Book remains at rest.
+Net force = N-W=0
