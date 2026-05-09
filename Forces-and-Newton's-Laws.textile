@@ -4,5 +4,6 @@ A force is a push or a pull. Forces are vectors. They have magnitude (how hard) 
 **Note**: We assume that the entire weight of an object is concentrated at a single point. This point is called the center of mass, and all external forces acting on the object are considered to act at this point, see Figure ‎3.1. For a uniform object (like a regular box or sphere), the center of mass is located at its geometric center. For irregular objects, the center of mass may be located at a different point depending on how the mass is distributed.
 
 
+
 <img width="577" height="253" alt="image" src="https://github.com/user-attachments/assets/a7fa06e4-dfe1-45ae-9f88-fc9fac111924" />
 
